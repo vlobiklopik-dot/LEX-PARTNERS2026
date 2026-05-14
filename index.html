@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEX PARTNERS — Юридична Корпорація</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #c4a47c;
+            --dark: #0f0f0f;
+            --gray: #1a1a1a;
+            --accent: #d4b48c;
+            --text: #e0e0e0;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; scroll-behavior: smooth; }
+        body { font-family: 'Playfair Display', serif; font-family: 'Segoe UI', sans-serif; background-color: var(--dark); color: var(--text); }
+        
+        /* Навігація */
+        header { position: fixed; width: 100%; top: 0; z-index: 1000; background: rgba(15, 15, 15, 0.95); border-bottom: 1px solid #333; padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 22px; font-weight: bold; letter-spacing: 2px; }
+        .logo span { color: var(--primary); }
+        nav a { color: var(--text); text-decoration: none; margin-left: 20px; font-size: 13px; text-transform: uppercase; transition: 0.3s; }
+        nav a:hover { color: var(--primary); }
+
+        /* Загальні стилі секцій */
+        section { padding: 100px 8%; min-height: 100vh; display: flex; flex-direction: column; justify-content: center; }
+        .section-header { text-align: center; margin-bottom: 60px; }
+        .section-header h2 { font-size: 36px; text-transform: uppercase; margin-bottom: 15px; }
+        .line { width: 80px; height: 3px; background: var(--primary); margin: 0 auto; }
+
+        /* 1. HERO */
+        .hero { background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1505664194779-8beaceb93744?q=80&w=2070') center/cover; text-align: center; }
+        .hero h1 { font-size: 60px; margin-bottom: 20px; }
+        .hero p { font-size: 20px; color: var(--primary); margin-bottom: 40px; letter-spacing: 3px; }
+
+        /* 2. ABOUT */
+        .about-box { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+        .about-text h3 { color: var(--primary); margin-bottom: 20px; }
+        .about-img img { width: 100%; border-radius: 5px; border: 1px solid var(--primary); padding: 10px; }
+
+        /* 3. SERVICES */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .card { background: var(--gray); padding: 40px; border: 1px solid #333; transition: 0.4s; }
+        .card i { font-size: 40px; color: var(--primary); margin-bottom: 20px; }
+        .card:hover { transform: translateY(-10px); border-color: var(--primary); }
+
+        /* 4. TEAM */
+        .team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+        .member { text-align: center; }
+        .member img { width: 100%; height: 300px; object-fit: cover; filter: grayscale(1); transition: 0.5s; }
+        .member:hover img { filter: grayscale(0); }
+        .member h4 { margin-top: 15px; color: var(--primary); }
+
+        /* 5. REVIEWS */
+        .review { background: #111; padding: 40px; border-left: 5px solid var(--primary); font-style: italic; }
+
+        /* 6. BLOG */
+        .blog-card { background: var(--gray); overflow: hidden; }
+        .blog-content { padding: 20px; }
+        .blog-date { font-size: 12px; color: var(--primary); }
+
+        /* 7. CONTACT */
+        .contact-flex { display: grid; grid-template-columns: 1fr 2fr; gap: 40px; }
+        input, textarea { width: 100%; padding: 15px; background: #222; border: 1px solid #444; color: white; margin-bottom: 20px; }
+        .btn { background: var(--primary); color: white; border: none; padding: 15px 40px; cursor: pointer; text-transform: uppercase; font-weight: bold; }
+
+        footer { background: #050505; padding: 50px; text-align: center; border-top: 1px solid #222; }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">LEX <span>PARTNERS</span></div>
+    <nav>
+        <a href="#home">Головна</a>
+        <a href="#about">Про нас</a>
+        <a href="#services">Послуги</a>
+        <a href="#team">Команда</a>
+        <a href="#blog">Блог</a>
+        <a href="#contact">Контакти</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h1>Правосуддя без компромісів</h1>
+    <p>ВАШ НАДІЙНИЙ ПАРТНЕР У СВІТІ ЗАКОНУ</p>
+    <a href="#contact" class="btn">Записатись на зустріч</a>
+</section>
+
+<section id="about">
+    <div class="about-box">
+        <div class="about-text">
+            <h2>Ми працюємо на ваш успіх</h2>
+            <div class="line" style="margin: 20px 0;"></div>
+            <p>Заснована в 2013 році, компанія «LEX PARTNERS» стала лідером у сфері корпоративного та цивільного права в регіоні. Наша місія — надавати якісну юридичну допомогу, доступну кожному.</p>
+        </div>
+        <div class="about-img">
+            <img src="https://images.unsplash.com/photo-1521791136364-798a7bc0d262?q=80&w=1000" alt="Meeting">
+        </div>
+    </div>
+</section>
+
+<section id="services">
+    <div class="section-header">
+        <h2>Наші Спеціалізації</h2>
+        <div class="line"></div>
+    </div>
+    <div class="grid">
+        <div class="card"><i class="fas fa-gavel"></i><h3>Кримінальне право</h3><p>Захист у судах та на етапі досудового слідства.</p></div>
+        <div class="card"><i class="fas fa-briefcase"></i><h3>Бізнес консалтинг</h3><p>Повний юридичний супровід вашого підприємства.</p></div>
+        <div class="card"><i class="fas fa-home"></i><h3>Нерухомість</h3><p>Перевірка об'єктів та супровід договорів купівлі-продажу.</p></div>
+        <div class="card"><i class="fas fa-users"></i><h3>Сімейне право</h3><p>Розлучення, аліменти та поділ майна.</p></div>
+        <div class="card"><i class="fas fa-shield-alt"></i>
